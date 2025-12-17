@@ -1,0 +1,23 @@
+/* 一般放在全局样式的最前面，匹配所有元素*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 在 :root 里定义变量和字体基准 */
+:root {
+  font-size: 0.875em;
+}
+
+::-webkit-scrollbar {
+  display: none; /* Chrome/Safari/Edge */
+}
+
+body {
+  background-color: #e2e1e4;
+}
+
+li {
+  list-style: none;
+}
